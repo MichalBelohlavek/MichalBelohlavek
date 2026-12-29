@@ -1,7 +1,21 @@
 # Michal Bělohlávek
 
-PhD student at the Faculty of Electrical Engineering, Czech Technical University in Prague. I run small,
-controlled experiments to see what neural networks learn and what they lose when something changes.
+PhD student at the Faculty of Electrical Engineering, Czech Technical University in Prague, working on
+**continual learning**: how a model can keep learning new things without losing what it already knows.
+I like small, controlled experiments where it is clear what a network learned and what it forgot.
+
+## Interests
+
+- Continual learning and forgetting, in small networks and in language models
+- Reuse: when a new task can be built from parts of earlier ones
+- Writing new knowledge into a trained model, with adapters (LoRA) and hypernetworks
+- Memory in the brain as a source of ideas, with a fast short-term store and a slow long-term one
+- Graph neural networks and hyperparameter optimization
+
+## Ongoing work
+
+Most of what I work on is still in progress and not public yet. It is mainly about continual learning and the
+reuse of earlier knowledge. I add projects here once they are finished enough to share.
 
 ## Projects
 
