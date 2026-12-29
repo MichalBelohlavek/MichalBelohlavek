@@ -27,6 +27,8 @@ reuse of earlier knowledge. I add projects here once they are finished enough to
   pieces, and sets its own homework. For fun.
 - [**sbirka-analyza-3**](https://github.com/MichalBelohlavek/sbirka-analyza-3): a collection of solved problems
   in mathematical analysis, in Czech, written with three co-authors.
+- [**posters**](https://github.com/MichalBelohlavek/posters): posters I have presented, starting with the one from
+  the EEML 2026 summer school.
 
 ## Paper
 
